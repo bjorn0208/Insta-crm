@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #050505;
+  --color-brand-primary: #E1306C;
+  --color-brand-secondary: #F56040;
+  
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui;
+}
+
+/* Glassmorphism utilities */
+@layer utilities {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+  .ig-gradient {
+    @apply bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7];
+  }
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: #e0e0e0;
+}
